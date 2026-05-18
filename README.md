@@ -2,6 +2,8 @@
 
 A minimal intro setup for getting started with Databricks Genie Spaces and optimizing their performance.
 
+## [Guide/Video](https://www.youtube.com/watch?v=4UDvsAllTnQ&t=626s)
+
 ## Notebooks
 
 1. **`01_Create_Synthetic_Retail_Data.ipynb`** — Generate synthetic retail data to use as a sample dataset.
